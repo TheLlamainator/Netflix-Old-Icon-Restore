@@ -1,0 +1,21 @@
+{
+   "content_scripts": [ {
+      "css": [ "styles.css" ],
+      "js": [ "icons-db.js", "image-cache.js", "tags.js", "content.js" ],
+      "matches": [ "*://*.netflix.com/*" ],
+      "run_at": "document_idle"
+   } ],
+   "description": "Restores 900+ retired Netflix profile icons. Browse by show, filter by category, and set any as your profile pic across all devices!",
+   "icons": {
+      "128": "icons/icon128.png",
+      "48": "icons/icon48.png"
+   },
+   "manifest_version": 3,
+   "name": "Llama Old Netflix Icon's",
+   "permissions": [  ],
+   "version": "1.0.0",
+   "web_accessible_resources": [ {
+      "matches": [ "*://*.netflix.com/*" ],
+      "resources": [ "page-bridge.js" ]
+   } ]
+}

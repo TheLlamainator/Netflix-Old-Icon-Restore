@@ -1,0 +1,47 @@
+/* Netflix Classic Icons — styles v4.0 */
+
+/* Toast notifications */
+.nci-toast {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  padding: 10px 24px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  z-index: 999999;
+  pointer-events: none;
+  white-space: nowrap;
+  max-width: 90vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.nci-toast-visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+.nci-toast-success { background: #1a7f37; color: #fff; }
+.nci-toast-warn { background: #b35900; color: #fff; }
+.nci-toast-info { background: #333; color: #fff; }
+
+/* Our injected icon buttons — hover effects */
+[data-nci-id] {
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+[data-nci-id]:hover {
+  transform: scale(1.08);
+  z-index: 1;
+}
+[data-nci-id]:focus-visible {
+  outline: 2px solid #e50914;
+  outline-offset: 2px;
+}
+
+/* Hide scrollbar on our items containers */
+[data-nci-injected] [data-uia="profile-icon-carousel+row+items"]::-webkit-scrollbar {
+  display: none;
+}
